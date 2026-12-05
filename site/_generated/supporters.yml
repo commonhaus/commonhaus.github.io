@@ -278,6 +278,10 @@ theresa-m:
   url: 'https://github.com/theresa-m'
   avatarUrl: >-
     https://avatars.githubusercontent.com/u/12902323?u=38cb3d04d2feaedc5f3902bbeda912b31e6a13ee&v=4
+todoist:
+  login: todoist
+  url: 'https://github.com/todoist'
+  avatarUrl: 'https://avatars.githubusercontent.com/u/2565372?v=4'
 velo:
   login: velo
   url: 'https://github.com/velo'
