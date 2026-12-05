@@ -292,7 +292,7 @@ graemerocher:
   login: graemerocher
   url: 'https://github.com/graemerocher'
   avatarUrl: 'https://avatars.githubusercontent.com/u/66626?v=4'
-  company: '@Oraclelabs'
+  company: '@Oracle'
   name: Graeme Rocher
   bio: >-
     Creator of Grails (http://grails.org) and Micronaut (http://micronaut.io)
