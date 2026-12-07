@@ -6,7 +6,7 @@
   "group": "commonhaus/cf-egc",
   "groupSize": 20,
   "groupVotes": 13,
-  "countedVotes": 15,
+  "countedVotes": 17,
   "droppedVotes": 2,
   "votingThreshold": "twothirds",
   "categories": {
@@ -88,6 +88,18 @@
           "url": "https://github.com/eitch",
           "createdAt": "2026-04-17T13:25:19Z",
           "reaction": "👍"
+        },
+        {
+          "login": "yrodiere",
+          "url": "https://github.com/yrodiere",
+          "createdAt": "2026-12-07T14:58:45Z",
+          "reaction": "👍"
+        },
+        {
+          "login": "yrodiere-agent",
+          "url": "https://github.com/yrodiere-agent",
+          "createdAt": "2026-12-07T14:58:27Z",
+          "reaction": "👍"
         }
       ]
     },
@@ -143,6 +155,18 @@
       "url": "https://github.com/eitch",
       "createdAt": "2026-04-17T13:25:19Z",
       "reaction": "👍"
+    },
+    {
+      "login": "yrodiere",
+      "url": "https://github.com/yrodiere",
+      "createdAt": "2026-12-07T14:58:45Z",
+      "reaction": "👍"
+    },
+    {
+      "login": "yrodiere-agent",
+      "url": "https://github.com/yrodiere-agent",
+      "createdAt": "2026-12-07T14:58:27Z",
+      "reaction": "👍"
     }
   ],
   "missingGroupActors": [
@@ -181,7 +205,7 @@
   "number": 307,
   "repoName": "commonhaus/foundation",
   "date": "2026-04-16T17:59:44Z",
-  "updated": "2026-07-09T12:24:03Z",
+  "updated": "2026-12-07T14:58:59Z",
   "tags": [
     "vote/open",
     "notice"
