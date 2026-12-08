@@ -2,7 +2,7 @@
   "title": "Revise partner reference requirements in terms and conditions",
   "voteType": "marthas",
   "hasQuorum": true,
-  "isDone": false,
+  "isDone": true,
   "group": "commonhaus/cf-egc",
   "groupSize": 20,
   "groupVotes": 14,
@@ -201,18 +201,29 @@
       "url": "https://github.com/sdelamo"
     }
   ],
+  "manualCloseComments": {
+    "author": {
+      "login": "ebullient",
+      "url": "https://github.com/ebullient"
+    },
+    "createdAt": "2026-12-08T13:02:39Z",
+    "body": "Quorum reached",
+    "url": "https://github.com/commonhaus/foundation/pull/307#issuecomment-7517788834"
+  },
   "commentId": "IC_kwDOKRPTI87-Db2D",
   "github": "https://github.com/commonhaus/foundation/pull/307",
   "itemId": "PR_kwDOKRPTI87TD0_u",
   "number": 307,
   "repoName": "commonhaus/foundation",
   "date": "2026-04-16T17:59:44Z",
-  "updated": "2026-12-08T02:36:05Z",
+  "updated": "2026-12-08T13:02:56Z",
   "tags": [
-    "vote/open",
     "notice",
-    "vote/quorum"
+    "vote/done",
+    "vote/quorum",
+    "closed"
   ],
-  "closed": false,
-  "progress": "https://www.commonhaus.org/votes/vote-quorum.svg"
+  "closed": true,
+  "closedAt": "2026-12-08T13:02:59Z",
+  "progress": "https://www.commonhaus.org/votes/vote-closed.svg"
 }
