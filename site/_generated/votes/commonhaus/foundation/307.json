@@ -1,12 +1,12 @@
 {
   "title": "Revise partner reference requirements in terms and conditions",
   "voteType": "marthas",
-  "hasQuorum": false,
+  "hasQuorum": true,
   "isDone": false,
   "group": "commonhaus/cf-egc",
   "groupSize": 20,
-  "groupVotes": 13,
-  "countedVotes": 17,
+  "groupVotes": 14,
+  "countedVotes": 18,
   "droppedVotes": 2,
   "votingThreshold": "twothirds",
   "categories": {
@@ -43,6 +43,12 @@
           "login": "ebullient",
           "url": "https://github.com/ebullient",
           "createdAt": "2026-04-16T18:54:01Z",
+          "reaction": "👍"
+        },
+        {
+          "login": "evanchooly",
+          "url": "https://github.com/evanchooly",
+          "createdAt": "2026-12-08T02:35:51Z",
           "reaction": "👍"
         },
         {
@@ -175,10 +181,6 @@
       "url": "https://github.com/velo"
     },
     {
-      "login": "evanchooly",
-      "url": "https://github.com/evanchooly"
-    },
-    {
       "login": "maxandersen",
       "url": "https://github.com/maxandersen"
     },
@@ -205,11 +207,12 @@
   "number": 307,
   "repoName": "commonhaus/foundation",
   "date": "2026-04-16T17:59:44Z",
-  "updated": "2026-12-07T14:58:59Z",
+  "updated": "2026-12-08T02:36:05Z",
   "tags": [
     "vote/open",
-    "notice"
+    "notice",
+    "vote/quorum"
   ],
   "closed": false,
-  "progress": "https://www.commonhaus.org/votes/progress-9.svg"
+  "progress": "https://www.commonhaus.org/votes/vote-quorum.svg"
 }
